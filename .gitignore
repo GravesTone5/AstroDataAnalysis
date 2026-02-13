@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+.ipynb_checkpoints/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+.env
+Exercises/.env
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API keys and secrets
+*_api_key.txt
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
